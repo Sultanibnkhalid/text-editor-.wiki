@@ -18,15 +18,18 @@ follow the steps as shown in the image
 * After that when the project will be excuted, you will face a  message for the  unlicense IrisSkin. This message can be eliminated through the following
 Now use the code to make a thread to send the Enter-key value as follows
 in  form1() function
+
 ` Thread thread = new Thread(Th_Exec);
             thread.Start();`
 * function that thread will excute
+
 ` private void Th_Exec()
         {
             Thread.Sleep(1000);
             SendKeys.SendWait("{ENTER}");
           
         }`
+
 
 
 you will see your project with nice themes 
