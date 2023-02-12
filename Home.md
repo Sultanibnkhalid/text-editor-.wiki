@@ -25,13 +25,12 @@ in  form1() function
 * function that thread will excute.
 
 ` private void Th_Exec()
-        {
-            Thread.Sleep(1000);
-            SendKeys.SendWait("{ENTER}");
-          
+     { Thread.Sleep(1000);
+       SendKeys.SendWait("{ENTER}");
         }`
 
 ***
 
 you will see your project with nice themes 
+
 see full example [ from here](https://github.com/Sultanibnkhalid/text-editor-)
