@@ -8,7 +8,9 @@ How to use ready-made themes without a license In desktop c# windows form applic
 * Open the application that works in the Visual Studio and then go to the toolbox and click right on ColorDialog then> choose item 
 then n the dialog click brows and give the path of IresSkin.dll library
 follow the steps as shown in the image
+![...](https://github.com/Sultanibnkhalid/sakhir/blob/master/images/sk_f.JPG)
 * after that Drag and drop the tool SkinEngin it will appear bellow.
+![...](https://github.com/Sultanibnkhalid/sakhir/blob/master/images/sk_f_d.JPG)
 * Now copy themes  files to the debug folder of the project Then copy the name of the theme you want with the extension and put it as shown in the code bellow.
 `skinEngine1.SkinFile = "mp10green.ssk";`
 * After that when the project will be excuted, you will face a  message for the  unlicense IrisSkin. This message can be eliminated through the following
